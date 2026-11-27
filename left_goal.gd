@@ -1,8 +1,14 @@
 extends Area2D
 
+var score = 0
+
 func _on_body_entered(body):
 	if body.name == "Ball":
 		var label = get_node("../CanvasLayer/Label")
+		var score_label = get_node("../CanvasLayer/ScoreLabel")
+
+		score += 1
+		score_label.text = str(get_node("../Right goal").score) + " - " + str(score)
 
 		body.hide()
 		body.linear_velocity = Vector2(0, 0)
