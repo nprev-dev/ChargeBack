@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="SoccerGmae"
-run/main_scene="uid://ceuq4e4b76iqx"
+run/main_scene="uid://ckq73ycbtnadd"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
