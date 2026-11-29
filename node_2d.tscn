@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ceuq4e4b76iqx"]
 
+[ext_resource type="FontFile" uid="uid://cuomm1ogq732q" path="res://PressStart2P-Regular.ttf" id="11_vmd2t"]
 [ext_resource type="Texture2D" uid="uid://dgwp3igiqmy2d" path="res://soccer-field-background-vector.jpg" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://b3xb6rw5plkgw" path="res://red.png" id="2_0hol4"]
 [ext_resource type="Script" uid="uid://d1wuhogodk8xw" path="res://blue_player.gd" id="2_epypp"]
@@ -236,6 +237,7 @@ offset_bottom = 23.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0.9340804, 0.9340805, 0.93408036, 1)
 theme_override_font_sizes/font_size = 40
+theme_override_fonts/font = ExtResource("11_vmd2t")
 text = "0 - 0"
 horizontal_alignment = 1
 
