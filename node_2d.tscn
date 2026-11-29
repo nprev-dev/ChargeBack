@@ -63,6 +63,14 @@ radius = 19.235384
 position = Vector2(-51, 18)
 scale = Vector2(1.53, 1.4)
 
+[node name="Sprite2D2" type="Sprite2D" parent="BackBufferCopy" unique_id=1813841841]
+texture_filter = 1
+position = Vector2(407.18954, -58)
+scale = Vector2(1.0060899, 1.9)
+texture = ExtResource("1_wtcfe")
+region_enabled = true
+region_rect = Rect2(0, 0, 751, 30)
+
 [node name="Sprite2D" type="Sprite2D" parent="BackBufferCopy" unique_id=997221402]
 texture_filter = 1
 position = Vector2(407.18954, 220.71426)
@@ -217,6 +225,23 @@ GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
 GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
 GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
 GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL"
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer" unique_id=84935997]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.9340804, 0.9340805, 0.93408036, 1)
+theme_override_font_sizes/font_size = 40
+text = "0 - 0"
+horizontal_alignment = 1
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2065481541]
+position = Vector2(0, -100)
+anchor_mode = 0
 
 [connection signal="body_entered" from="Left goal" to="Left goal" method="_on_body_entered"]
 [connection signal="body_entered" from="Right goal" to="Right goal" method="_on_body_entered"]
