@@ -99,8 +99,8 @@ vframes = 4
 [node name="Sprite2D" type="Sprite2D" parent="Red Player/AimPivot" unique_id=388172190]
 texture_filter = 1
 position = Vector2(50, 0)
-scale = Vector2(3, 3)
-skew = 0.7853982
+rotation = 0.7853982
+scale = Vector2(4, 4)
 texture = ExtResource("4_ir8iy")
 
 [node name="Blue Player" type="CharacterBody2D" parent="." unique_id=1533097258]
@@ -124,8 +124,8 @@ vframes = 4
 [node name="Sprite2D" type="Sprite2D" parent="Blue Player/AimPivot" unique_id=1977755989]
 texture_filter = 1
 position = Vector2(50, 0)
-scale = Vector2(3, 3)
-skew = 0.7853982
+rotation = 0.7853982
+scale = Vector2(4, 4)
 texture = ExtResource("4_ir8iy")
 
 [node name="Walls" type="StaticBody2D" parent="." unique_id=973619700]
