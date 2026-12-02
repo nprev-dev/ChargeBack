@@ -58,6 +58,138 @@ bounce = 1.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_o23qf"]
 radius = 19.235384
 
+[sub_resource type="Animation" id="Animation_6lobq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/GoalText:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/GoalText:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Flash:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera2D:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("CanvasLayer/ScoreLabel:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_s2loo"]
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/GoalText:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/GoalText:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.3, 0.5, 0.7, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1.25, 1.25), Vector2(1, 1), Vector2(1.08, 1.08), Vector2(1, 1), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Flash:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.7), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera2D:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(12, -8), Vector2(-10, 9), Vector2(8, 6), Vector2(-6, -5), Vector2(3, 2), Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("CanvasLayer/ScoreLabel:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.55, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.6, 1.6), Vector2(1.6, 1.6), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5xl45"]
+_data = {
+&"RESET": SubResource("Animation_6lobq"),
+&"goal": SubResource("Animation_s2loo")
+}
+
 [node name="Node2D" type="Node2D" unique_id=341091443]
 
 [node name="BackBufferCopy" type="BackBufferCopy" parent="." unique_id=809539990]
@@ -171,12 +303,41 @@ script = ExtResource("6_4d7sh")
 position = Vector2(69, 326)
 shape = SubResource("RectangleShape2D_j0suv")
 
+[node name="Confetti" type="CPUParticles2D" parent="Left goal" unique_id=989621002]
+position = Vector2(80, 326)
+emitting = false
+amount = 80
+lifetime = 1.3
+one_shot = true
+explosiveness = 1.0
+spread = 75.0
+gravity = Vector2(0, 500)
+initial_velocity_min = 250.0
+initial_velocity_max = 520.0
+scale_amount_min = 5.0
+scale_amount_max = 8.0
+
 [node name="Right goal" type="Area2D" parent="." unique_id=1655263569]
 script = ExtResource("7_ir8iy")
 
 [node name="Rightgoal" type="CollisionShape2D" parent="Right goal" unique_id=74114747]
 position = Vector2(1077.5, 326.5)
 shape = SubResource("RectangleShape2D_w5v5u")
+
+[node name="Confetti" type="CPUParticles2D" parent="Right goal" unique_id=1692143000]
+position = Vector2(1070, 326)
+emitting = false
+amount = 80
+lifetime = 1.3
+one_shot = true
+explosiveness = 1.0
+direction = Vector2(-1, 0)
+spread = 75.0
+gravity = Vector2(0, 500)
+initial_velocity_min = 250.0
+initial_velocity_max = 520.0
+scale_amount_min = 5.0
+scale_amount_max = 8.0
 
 [node name="LeftBarrier" type="StaticBody2D" parent="." unique_id=1402558131]
 position = Vector2(95, 326)
@@ -214,19 +375,6 @@ shape = SubResource("CircleShape2D_o23qf")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1625409268]
 
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=352293135]
-visible = false
-offset_left = 170.0
-offset_top = 152.0
-offset_right = 1202.0
-offset_bottom = 439.0
-theme_override_font_sizes/font_size = 40
-text = "GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
-GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
-GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
-GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL
-GGGGGGOOOOOOOOOAAAAAAALLLLLLLLLL"
-
 [node name="ScoreLabel" type="Label" parent="CanvasLayer" unique_id=84935997]
 anchors_preset = 5
 anchor_left = 0.5
@@ -235,15 +383,47 @@ offset_left = -20.0
 offset_right = 20.0
 offset_bottom = 23.0
 grow_horizontal = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
 theme_override_colors/font_color = Color(0.9340804, 0.9340805, 0.93408036, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_fonts/font = ExtResource("11_vmd2t")
 text = "0 - 0"
 horizontal_alignment = 1
 
+[node name="GoalText" type="Label" parent="CanvasLayer" unique_id=1572024865]
+visible = false
+offset_left = 176.0
+offset_top = 230.0
+offset_right = 976.0
+offset_bottom = 370.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(0.88235295, 0.81960785, 0.039215688, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 10
+theme_override_constants/outline_size = 16
+theme_override_constants/shadow_outline_size = 16
+theme_override_fonts/font = ExtResource("11_vmd2t")
+theme_override_font_sizes/font_size = 120
+text = "GOAL!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Flash" type="ColorRect" parent="CanvasLayer" unique_id=571455092]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0)
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2065481541]
 position = Vector2(0, -100)
 anchor_mode = 0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=780179190]
+libraries/ = SubResource("AnimationLibrary_5xl45")
 
 [connection signal="body_entered" from="Left goal" to="Left goal" method="_on_body_entered"]
 [connection signal="body_entered" from="Right goal" to="Right goal" method="_on_body_entered"]
