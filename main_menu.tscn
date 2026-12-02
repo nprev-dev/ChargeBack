@@ -95,6 +95,20 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_0o4t1")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "PLAY 1V1"
 
+[node name="ControlsButton" type="Button" parent="." unique_id=1769920527]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 374.0
+offset_right = 716.0
+offset_bottom = 454.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_0o4t1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0o4t1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
+text = "CONTROLS"
+
 [node name="Controls" type="Control" parent="." unique_id=1988732668]
 visible = false
 layout_mode = 1
@@ -319,4 +333,20 @@ text = "MATCH STARTS IN 8"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="BackButton" type="Button" parent="Controls" unique_id=1399291174]
+layout_mode = 0
+offset_left = 476.0
+offset_top = 530.0
+offset_right = 676.0
+offset_bottom = 600.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_0o4t1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0o4t1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
+text = "BACK"
+
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="ControlsButton" to="." method="_on_controls_button_pressed"]
+[connection signal="pressed" from="Controls/BackButton" to="." method="_on_back_button_pressed"]
