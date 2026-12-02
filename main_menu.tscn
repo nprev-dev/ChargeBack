@@ -17,6 +17,17 @@ shadow_color = Color(0, 0, 0, 1)
 shadow_size = 1
 shadow_offset = Vector2(6, 6)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_piupa"]
+bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 1
+shadow_offset = Vector2(5, 5)
+
 [node name="MainMenu" type="Control" unique_id=1050158362]
 layout_mode = 3
 anchors_preset = 15
@@ -83,5 +94,229 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_0o4t1")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_0o4t1")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "PLAY 1V1"
+
+[node name="Controls" type="Control" parent="." unique_id=1988732668]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RedMove" type="Label" parent="Controls" unique_id=1912602192]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 196.0
+offset_right = 546.0
+offset_bottom = 220.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 16
+text = "MOVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="W" type="Label" parent="Controls" unique_id=1360891981]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 232.0
+offset_right = 482.0
+offset_bottom = 288.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "W"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="A" type="Label" parent="Controls" unique_id=751480145]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 296.0
+offset_right = 418.0
+offset_bottom = 352.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="S" type="Label" parent="Controls" unique_id=1654025591]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 296.0
+offset_right = 482.0
+offset_bottom = 352.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "S"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="D" type="Label" parent="Controls" unique_id=187238621]
+layout_mode = 0
+offset_left = 490.0
+offset_top = 296.0
+offset_right = 546.0
+offset_bottom = 352.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RedShoot" type="Label" parent="Controls" unique_id=641927601]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 388.0
+offset_right = 546.0
+offset_bottom = 412.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 16
+text = "SHOOT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Space" type="Label" parent="Controls" unique_id=2127972534]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 424.0
+offset_right = 546.0
+offset_bottom = 480.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "SPACE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BlueMove" type="Label" parent="Controls" unique_id=2120426100]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 196.0
+offset_right = 790.0
+offset_bottom = 220.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 16
+text = "MOVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Up" type="Label" parent="Controls" unique_id=582443931]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 232.0
+offset_right = 726.0
+offset_bottom = 288.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "↑"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Left" type="Label" parent="Controls" unique_id=1416417726]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 296.0
+offset_right = 662.0
+offset_bottom = 352.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "←"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Down" type="Label" parent="Controls" unique_id=264687011]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 296.0
+offset_right = 726.0
+offset_bottom = 352.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "↓"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Right" type="Label" parent="Controls" unique_id=1474240227]
+layout_mode = 0
+offset_left = 734.0
+offset_top = 296.0
+offset_right = 790.0
+offset_bottom = 352.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "→"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BlueShoot" type="Label" parent="Controls" unique_id=1767125473]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 388.0
+offset_right = 790.0
+offset_bottom = 412.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 16
+text = "SHOOT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Enter" type="Label" parent="Controls" unique_id=432427433]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 424.0
+offset_right = 790.0
+offset_bottom = 480.0
+theme_override_colors/font_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_piupa")
+text = "ENTER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Countdown" type="Label" parent="Controls" unique_id=501718339]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 540.0
+offset_right = 976.0
+offset_bottom = 580.0
+theme_override_colors/font_color = Color(0.88235295, 0.81960785, 0.039215688, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 24
+text = "MATCH STARTS IN 8"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
