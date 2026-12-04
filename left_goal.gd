@@ -18,7 +18,7 @@ func _on_body_entered(body):
 
 		await get_tree().create_timer(2.5).timeout
 
-		if blue_score == 2:
+		if blue_score == 3:
 			get_node("../Blue Player").frozen = true
 			get_node("../Red Player").frozen = true
 			get_node("../CanvasLayer/WinScreen/WinText").text = "BLUE WON"
