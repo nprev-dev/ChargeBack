@@ -1,5 +1,8 @@
 extends Control
 
+func _ready():
+	$LobbyMusic.play(18)
+
 func _on_play_button_pressed():
 	$PlayButton.hide()
 	$ControlsButton.hide()

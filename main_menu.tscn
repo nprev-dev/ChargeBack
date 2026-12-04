@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://cuomm1ogq732q" path="res://PressStart2P-Regular.ttf" id="3_qe12f"]
 [ext_resource type="Texture2D" uid="uid://b3xb6rw5plkgw" path="res://red.png" id="4_8qtwp"]
 [ext_resource type="Texture2D" uid="uid://d0vji7m62vss8" path="res://blue.png" id="5_dy7ct"]
+[ext_resource type="AudioStream" uid="uid://73eqsinrm7a7" path="res://lobbymusic.mp3" id="6_xbrvn"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0o4t1"]
 bg_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
@@ -346,6 +347,9 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_0o4t1")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_0o4t1")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0o4t1")
 text = "BACK"
+
+[node name="LobbyMusic" type="AudioStreamPlayer" parent="." unique_id=916083709]
+stream = ExtResource("6_xbrvn")
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="ControlsButton" to="." method="_on_controls_button_pressed"]
