@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://ceuq4e4b76iqx"]
 
 [ext_resource type="FontFile" uid="uid://cuomm1ogq732q" path="res://PressStart2P-Regular.ttf" id="11_vmd2t"]
+[ext_resource type="AudioStream" uid="uid://crlv47f3snke4" path="res://START.mp3" id="12_e8xte"]
+[ext_resource type="AudioStream" uid="uid://0smivg8yqb46" path="res://GOALL.mp3" id="13_ysjhh"]
 [ext_resource type="Texture2D" uid="uid://dgwp3igiqmy2d" path="res://soccer-field-background-vector.jpg" id="1_wtcfe"]
 [ext_resource type="Texture2D" uid="uid://b3xb6rw5plkgw" path="res://red.png" id="2_0hol4"]
 [ext_resource type="Script" uid="uid://d1wuhogodk8xw" path="res://blue_player.gd" id="2_epypp"]
@@ -375,6 +377,35 @@ shape = SubResource("CircleShape2D_o23qf")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1625409268]
 
+[node name="WinScreen" type="ColorRect" parent="CanvasLayer" unique_id=203142039]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="WinText" type="Label" parent="CanvasLayer/WinScreen" unique_id=416300018]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.9340804, 0.9340805, 0.93408036, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+theme_override_constants/shadow_offset_x = 10
+theme_override_constants/shadow_offset_y = 10
+theme_override_constants/outline_size = 16
+theme_override_constants/shadow_outline_size = 16
+theme_override_fonts/font = ExtResource("11_vmd2t")
+theme_override_font_sizes/font_size = 120
+text = "RED WON"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="ScoreLabel" type="Label" parent="CanvasLayer" unique_id=84935997]
 anchors_preset = 5
 anchor_left = 0.5
@@ -424,6 +455,13 @@ anchor_mode = 0
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=780179190]
 libraries/ = SubResource("AnimationLibrary_5xl45")
+
+[node name="Whistle" type="AudioStreamPlayer" parent="." unique_id=1163406436]
+stream = ExtResource("12_e8xte")
+autoplay = true
+
+[node name="GoalVoice" type="AudioStreamPlayer" parent="." unique_id=1947222595]
+stream = ExtResource("13_ysjhh")
 
 [connection signal="body_entered" from="Left goal" to="Left goal" method="_on_body_entered"]
 [connection signal="body_entered" from="Right goal" to="Right goal" method="_on_body_entered"]

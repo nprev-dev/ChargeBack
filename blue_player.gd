@@ -4,9 +4,12 @@ var charged = false
 var has_ball = false
 var timer = 0
 var aim = Vector2(-1, 0)
+var frozen = false
 
 func _physics_process(delta): # physics
 	var input_direction = Input.get_vector("p1_left", "p1_right", "p1_up", "p1_down")
+	if frozen:
+		input_direction = Vector2(0, 0)
 	velocity = input_direction * 400
 	move_and_slide()
 	

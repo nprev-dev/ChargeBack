@@ -14,8 +14,18 @@ func _on_body_entered(body):
 		body.linear_velocity = Vector2(0, 0)
 		get_node("../AnimationPlayer").play("goal")
 		$Confetti.emitting = true
+		get_node("../GoalVoice").play()
 
-		await get_tree().create_timer(1.3).timeout
+		await get_tree().create_timer(2.5).timeout
+
+		if red_score == 2:
+			get_node("../Blue Player").frozen = true
+			get_node("../Red Player").frozen = true
+			get_node("../CanvasLayer/WinScreen/WinText").text = "RED WON"
+			get_node("../CanvasLayer/WinScreen").show()
+			await get_tree().create_timer(3).timeout
+			get_tree().change_scene_to_file("res://main_menu.tscn")
+			return
 
 		body.position = Vector2(571, 325)
 		get_node("../Blue Player").position = Vector2(877, 353)
@@ -26,3 +36,11 @@ func _on_body_entered(body):
 		body.bounced = false
 		
 		body.show()
+		get_node("../Blue Player").frozen = true
+		get_node("../Red Player").frozen = true
+
+		await get_tree().create_timer(2).timeout
+
+		get_node("../Blue Player").frozen = false
+		get_node("../Red Player").frozen = false
+		get_node("../Whistle").play()
